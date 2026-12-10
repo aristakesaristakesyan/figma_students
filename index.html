@@ -4,8 +4,159 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+      <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+          <div class="container header-content">
+
+            <div class="logo">
+                <h2>⬡ COURTNEY<br> LANKA</h2>
+            </div>
+
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#">How to start</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Technologies</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#" class="team-btn">BUILD A TEAM →</a></li>
+                    <li><a href="#">Contact us</a></li>
+                </ul>
+            </nav>
+
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+        </div>
+    </header>
+
+
+
+    <section class="hero">
+        <div class="container hero-content">
+
+            <div class="hero-text">
+                <h1>Building dev team,<br>
+                    Quickly and<br>
+                    Affordably
+                </h1>
+
+                <p>
+                    We specialize in helping you build a team of expert
+                    developers, testers, and leaders. We are setup to
+                    deliver long term solutions, or scale to different
+                    needs quickly.
+                </p>
+
+                <button>Build a team →</button>
+            </div>
+
+            <div class="hero-image">
+                <img src="images/team.jpg" alt="Development team">
+            </div>
+
+        </div>
+    </section>
+
+
+  
+    <section class="services">
+        <div class="container services-content">
+
+            <div class="service-card">
+                <div class="icon">✣</div>
+                <div>
+                    <h3>Architect your Solution</h3>
+                    <p>
+                        Our team in our operational, technological,
+                        and strategic challenges through an in-depth
+                        understanding of your business.
+                    </p>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="icon">⚙</div>
+                <div>
+                    <h3>Engineer your Solution</h3>
+                    <p>
+                        We promptly put together your software
+                        engineering dream team to fulfill your
+                        specific requirements.
+                    </p>
+                </div>
+            </div>
+
+            <div class="service-card">
+                <div class="icon">◎</div>
+                <div>
+                    <h3>ReEngineer your Business Process</h3>
+                    <p>
+                        Bolster by our team, your digital
+                        transformation swiftly gains speed and
+                        evolves into a digital acceleration.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- HOW TO START -->
+    <section class="process">
+        <div class="container">
+
+            <div class="process-title">
+                <h4>How to Start</h4>
+                <h2>Easy Process</h2>
+                <p>
+                    We specialize in helping you build a team of
+                    expert developers, testers, and leaders.
+                </p>
+            </div>
+
+            <div class="process-content">
+
+                <div class="process-card">
+                    <span></span>
+                    <h3>01 <small>YOU ASK</small></h3>
+                </div>
+
+                <div class="process-card">
+                    <span></span>
+                    <h3>02 <small>WE PROCEED</small></h3>
+                </div>
+
+                <div class="process-card">
+                    <span></span>
+                    <h3>03 <small>Negotiate</small></h3>
+                </div>
+
+                <div class="process-card">
+                    <span></span>
+                    <h3>04 <small>YOU GET</small></h3>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container footer-content">
+            <h2>COURTNEY LANKA</h2>
+            <p>Building development teams quickly and affordably.</p>
+            <p>© 2026 Courtney Lanka. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <script>
+        function toggleMenu() {
+            document.getElementById("nav-menu").classList.toggle("active");
+        }
+    </script>
+
 </body>
 </html>
